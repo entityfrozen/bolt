@@ -6,7 +6,7 @@
 
   function buildLauncher(host) {
     const escapedHost = host.replaceAll("&", "&amp;").replaceAll('"', "&quot;");
-    return \`<!doctype html>
+    return `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -37,12 +37,12 @@ footer{margin-top:16px;color:#73777f;font-size:11px;line-height:1.6}
 <div class="eyebrow">Celestial / Desktop launcher</div>
 <h1>Your space,<br>one click away.</h1>
 <p>Launch Celestial in your browser, with full support for sign-in, browsing, and saved sessions.</p>
-<a class="action" href="\${escapedHost}/" target="_blank" rel="noopener noreferrer">Launch Celestial ↗</a>
-<div class="destination"><b>Connected destination</b>\${escapedHost}/</div>
+<a class="action" href="${escapedHost}/" target="_blank" rel="noopener noreferrer">Launch Celestial ↗</a>
+<div class="destination"><b>Connected destination</b>${escapedHost}/</div>
 <footer>Created for this Celestial deployment. If the domain changes, download a new launcher from its sign-in page.</footer>
 </main>
 </body>
-</html>\`;
+</html>`;
   }
 
   button.addEventListener("click", () => {
